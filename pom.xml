@@ -18,7 +18,7 @@
         <javafx.plugin.version>0.0.8</javafx.plugin.version>
         <guava.version>33.8.0-jre</guava.version>
         <fxcity.version>8.8.8</fxcity.version>
-        <xtrike.resources.version>3.5.7</xtrike.resources.version>
+        <xtrike.resources.version>3.5.8</xtrike.resources.version>
     </properties>
 
     <dependencies>
